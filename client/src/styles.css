@@ -1,0 +1,17 @@
+body { font-family: system-ui, sans-serif; color: #222; margin: 0; }
+main { max-width: 640px; margin: 32px auto; padding: 0 16px; }
+.grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 16px 0; }
+.seat { padding: 14px 0; border-radius: 8px; border: 2px solid transparent; font-weight: 600; font-size: 15px; cursor: pointer; color: #222; }
+.seat:disabled { cursor: not-allowed; }
+.available { background: #d3f9d8; }
+.held { background: #ffec99; }
+.booked { background: #ced4da; color: #666; }
+.selected { border-color: #1c7ed6; background: #a5d8ff; }
+.legend span { display: inline-block; padding: 2px 8px; border-radius: 4px; margin-right: 6px; font-size: 13px; }
+.action { padding: 8px 14px; margin-right: 8px; cursor: pointer; }
+.msg { min-height: 22px; margin: 8px 0; }
+.error { color: #c92a2a; }
+.ok { color: #2b8a3e; }
+.hold { padding: 12px; border: 1px solid #ddd; border-radius: 8px; }
+.timer { font-size: 22px; font-weight: 700; }
+small { color: #777; }
